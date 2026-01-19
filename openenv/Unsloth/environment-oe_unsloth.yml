@@ -1,0 +1,14 @@
+name: oe-unsloth
+
+dependencies:
+  - python=3.12
+
+variables:
+    HF_TOKEN: <add_my_HF_TOKEN>
+    # WORKER_USER: jk
+    # WORKER_IPS: 192.168.200.13
+
+    # MODEL: unsloth/gpt-oss-20b-unsloth-bnb-4bit
+    # TENSOR_PARALLEL: 2
+    # MAX_MODEL_LEN: 8192
+    # GPU_MEMORY_UTIL: 0.90

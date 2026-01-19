@@ -1,0 +1,81 @@
+# --pre
+# --index-strategy "unsafe-best-match"
+
+--extra-index-url https://download.pytorch.org/whl/nightly/cu130
+--extra-index-url https://download.pytorch.org/whl/cu130
+
+jupyterlab  #==4.4.7
+ipywidgets  #==8.1.7
+ipykernel<7.0
+
+jupyterlab-nvidia-nsight    #==0.7.0
+jupyterlab_nvdashboard  #>=0.13  #==0.13.0
+
+# DL
+torch>=2.11.dev #==2.9.0+cu130 
+torchvision>=0.24.dev #==0.24.0
+accelerate  #==1.10.1
+transformers    #==4.56.1
+datasets    #==4.3.0
+diffusers   #==0.35.1
+peft    #==0.17.1
+trl #==0.19.1
+nvidia-ml-py>=13.580.82 #--> replaces/remove pynvml, if present
+
+# Traditional ML
+scikit-learn    #==1.7.1
+xgboost #==3.0.5
+lightgbm    #==4.6.0
+
+# Data Processing
+numpy   #==2.1.0
+pandas  #==2.3.2
+polars  #==1.33.1
+dask    #==2025.9.1
+albumentations  #==2.0.8
+opencv-python-headless  #>=4.12  #==4.12.0.88
+
+# Visualization
+matplotlib  #==3.10.6
+seaborn #==0.13.2
+plotly  #==6.3.0
+
+# Others
+tqdm    #==4.67.1
+pillow  #==11.3.0
+huggingface_hub #>=0.34.0,<1.0
+hf_transfer #==0.1.9
+bitsandbytes    #==0.48.1
+
+# From notebook
+transformers    #==4.56.2
+trackio
+# unsloth_zoo[base] @ git+https://github.com/unslothai/unsloth-zoo
+# unsloth[base] @ git+https://github.com/unslothai/unsloth
+tokenizers
+trl #==0.22.2
+unsloth
+unsloth_zoo
+# uv pip install --upgrade --no-deps 
+
+# OpenEnvironment setup
+# !pip install -qqq fastapi uvicorn requests open_spiel
+# !pip install fastapi uvicorn requests
+# !pip install open_spiel --prefer-binary
+# !git clone https://github.com/meta-pytorch/OpenEnv.git > /dev/null 2>&1
+# %cd OpenEnv
+# !git checkout 83dda10
+# import subprocess, sys, os
+# from pathlib import Path
+# sys.path.insert(0, './src')
+# working_directory = str(Path.cwd().parent.absolute() / "OpenEnv")
+fastapi
+starlette
+annotated_doc
+uvicorn
+requests
+
+--only-binary open_spiel
+open_spiel
+absl-py #==2.3.1
+ml-collections  #==1.1.0

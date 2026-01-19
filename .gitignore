@@ -1,0 +1,8 @@
+.git
+#.github
+.ipynb_checkpoints
+.venv
+
+__pycache__
+outputs
+unsloth_compiled_cache
