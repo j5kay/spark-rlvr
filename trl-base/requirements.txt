@@ -1,0 +1,36 @@
+# Needed for CUDA 13.0-based packages (i.e. "+cu130" versions)
+--extra-index-url https://download.pytorch.org/whl/cu130
+
+# All core RL-related requirements
+datasets            # datasets-4.5.0
+huggingface-hub     # huggingface-hub-0.36.0
+trackio             # trackio-0.15.0
+transformers        # transformers-4.57.6
+trl                 # trl-0.27.0
+
+
+# Required for trl ~0.27.0
+math_verify     # math_verify-0.9.0
+# Need to build vllm==0.12.0 -- See README.md
+
+
+# Required for vllm 0.12.0
+torch==2.9.1        # torch-2.9.1
+torchaudio==2.9.1   # torchaudio-2.9.1
+torchvision==0.24.1 # torchvision-0.24.1
+
+
+# Queued for eventual inclusion
+# unsloth
+
+
+# REMOVE ME (at some point)
+# rapidfireai     # rapidfireai-0.12.9
+# ipython         # ipython-9.9.0 
+
+
+
+# Extras
+# ======
+# trl demos/src: git clone https://github.com/huggingface/trl.git
+#

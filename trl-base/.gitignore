@@ -1,0 +1,11 @@
+.git
+#.github
+.ipynb_checkpoints
+.venv
+
+__pycache__
+environment.yml
+outputs
+unsloth_compiled_cache
+trainer_output
+*-source-*
